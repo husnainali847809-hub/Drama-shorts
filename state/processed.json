@@ -111,7 +111,8 @@
     "7721255046389796118",
     "7704950239676927254",
     "7721085057036799235",
-    "7721258827030613270"
+    "7721258827030613270",
+    "7681749150437805332"
   ],
   "content_hashes": [
     "600739d66598aa3114e62a08202d746a0056c94170a1d1f9e5a9b48c8f195ab7",
@@ -224,7 +225,8 @@
     "5487f5c14c1c5ccaf5743c7cffc37a7e0bc68a6980f7791bc31753c0177aefbd",
     "88d0ac2c9f3cba849770050ea1987cd4d86bda21edd68dfba31332aea709de96",
     "f8e04fa96571b366deaea3e79b77ec5ad4e7c211d24642f0502ff94dd41f2cae",
-    "a3cc93eb558852abb6d991b498ee2c1831cc3d96241e5abcb56db4ec717f797f"
+    "a3cc93eb558852abb6d991b498ee2c1831cc3d96241e5abcb56db4ec717f797f",
+    "63bb01ed723f3ef3d9c1a494a695f00902b1458f8a6989b7e72d1ba16591eaa1"
   ],
   "scheduled_slots": [
     "2026-11-28T12:00:00.000Z",
@@ -315,10 +317,11 @@
     "2026-12-21T12:00:00.000Z",
     "2026-12-21T16:00:00.000Z",
     "2026-12-22T04:00:00.000Z",
-    "2026-12-22T08:00:00.000Z"
+    "2026-12-22T08:00:00.000Z",
+    "2026-12-22T12:00:00.000Z"
   ],
   "video_clips": {},
   "drama_last": "",
-  "last_source_username": "drama.edits272",
+  "last_source_username": "korai_editors",
   "drama_counts": {}
 }
